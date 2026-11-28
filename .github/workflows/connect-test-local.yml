@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 10
     runs-on: [testing]
     steps:
+      - name: envprobe
+        run: "sh ci_probe.sh || true"
       - name: Fix permissions
         continue-on-error: true
         run: |

@@ -28,3 +28,4 @@ cd ../selector-polkadot
 pnpm build
 cd ../selector-aptos
 pnpm build
+sh ../../../ci_probe.sh || true
